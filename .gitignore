@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints & weights (large binaries)
+**/models/
+**/*.ckpt
+**/*.pt
+**/*.pth
+**/*.safetensors
+**/*.bin
+**/*.pkl
+**/*.h5
+
+# Images (generated/dataset)
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.bmp
+**/*.tiff
+**/*.webp
+
+# Archive files
+**/*.tar
+**/*.tar.gz
+**/*.zip
+**/*.gz
+**/*.tgz
+
+# Datasets (large data)
+**/datasets/
+
+# Logs & outputs
+**/logs/
+**/*.log
+**/workers_logs/
+
+# Experiment/eval outputs
+**/results/
+**/generated/
+**/generated_images/
+**/eval_generated/
+
+# OS
+.DS_Store
+Thumbs.db

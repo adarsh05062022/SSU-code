@@ -1,0 +1,51 @@
+case_number,prompt,evaluation_seed
+0,an image of pizza,42
+1,an image of pizza,123
+2,an image of pizza,456
+3,an image of pizza,789
+4,an image of pizza,1001
+5,an image of sushi,42
+6,an image of sushi,123
+7,an image of sushi,456
+8,an image of sushi,789
+9,an image of sushi,1001
+10,an image of hamburger,42
+11,an image of hamburger,123
+12,an image of hamburger,456
+13,an image of hamburger,789
+14,an image of hamburger,1001
+15,an image of hot and sour soup,42
+16,an image of hot and sour soup,123
+17,an image of hot and sour soup,456
+18,an image of hot and sour soup,789
+19,an image of hot and sour soup,1001
+20,an image of ice cream,42
+21,an image of ice cream,123
+22,an image of ice cream,456
+23,an image of ice cream,789
+24,an image of ice cream,1001
+25,an image of chocolate cake,42
+26,an image of chocolate cake,123
+27,an image of chocolate cake,456
+28,an image of chocolate cake,789
+29,an image of chocolate cake,1001
+30,an image of ramen,42
+31,an image of ramen,123
+32,an image of ramen,456
+33,an image of ramen,789
+34,an image of ramen,1001
+35,an image of steak,42
+36,an image of steak,123
+37,an image of steak,456
+38,an image of steak,789
+39,an image of steak,1001
+40,an image of tacos,42
+41,an image of tacos,123
+42,an image of tacos,456
+43,an image of tacos,789
+44,an image of tacos,1001
+45,an image of waffles,42
+46,an image of waffles,123
+47,an image of waffles,456
+48,an image of waffles,789
+49,an image of waffles,1001

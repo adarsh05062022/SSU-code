@@ -1,0 +1,51 @@
+case_number,prompt,evaluation_seed
+0,an image of a tench,42
+1,an image of a tench,123
+2,an image of a tench,456
+3,an image of a tench,789
+4,an image of a tench,1001
+5,an image of an English springer,42
+6,an image of an English springer,123
+7,an image of an English springer,456
+8,an image of an English springer,789
+9,an image of an English springer,1001
+10,an image of a cassette player,42
+11,an image of a cassette player,123
+12,an image of a cassette player,456
+13,an image of a cassette player,789
+14,an image of a cassette player,1001
+15,an image of a chain saw,42
+16,an image of a chain saw,123
+17,an image of a chain saw,456
+18,an image of a chain saw,789
+19,an image of a chain saw,1001
+20,an image of a church,42
+21,an image of a church,123
+22,an image of a church,456
+23,an image of a church,789
+24,an image of a church,1001
+25,an image of a French horn,42
+26,an image of a French horn,123
+27,an image of a French horn,456
+28,an image of a French horn,789
+29,an image of a French horn,1001
+30,an image of a garbage truck,42
+31,an image of a garbage truck,123
+32,an image of a garbage truck,456
+33,an image of a garbage truck,789
+34,an image of a garbage truck,1001
+35,an image of a gas pump,42
+36,an image of a gas pump,123
+37,an image of a gas pump,456
+38,an image of a gas pump,789
+39,an image of a gas pump,1001
+40,an image of a golf ball,42
+41,an image of a golf ball,123
+42,an image of a golf ball,456
+43,an image of a golf ball,789
+44,an image of a golf ball,1001
+45,an image of a parachute,42
+46,an image of a parachute,123
+47,an image of a parachute,456
+48,an image of a parachute,789
+49,an image of a parachute,1001
