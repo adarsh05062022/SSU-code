@@ -4,14 +4,11 @@
 ### Selective Subspace Unlearning for Text-to-Image Diffusion Models
 
 
-<br>
-
-
 **Adarsh Dubey · Mridul Sharma · Parimala Kancharla**
 
 *Indian Institute of Technology Mandi, India*
 
-<br>
+
 
 [🌐 Project Website](https://ssuprl.netlify.app/) &nbsp; • &nbsp;
 [📄 Research Paper](https://www.sciencedirect.com/science/article/pii/S0167865526002382) &nbsp; • &nbsp;
